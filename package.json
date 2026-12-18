@@ -1,0 +1,11 @@
+{
+  "name": "sqiril-notes",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A Markdown and text editor app for [Sqiril Copilot](https://github.com/devaraj764/SqirilCopilot): write notes, docs and plain text with the Copilot beside you.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  }
+}
